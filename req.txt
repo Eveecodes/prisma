@@ -1,0 +1,27 @@
+# Commands to execute the code for the first time (Windows)
+
+# 1. Navigate to the project directory
+cd exp_5
+
+# 2. Install dependencies (including Prisma)
+npm install
+
+# 3. Initialize Prisma with SQLite database (if not already initialized)
+# Note: This step may already be done, but run it if the prisma folder doesn't exist
+npx prisma init --datasource-provider sqlite
+
+# 4. Push the database schema to create the database
+npx prisma db push
+
+# 5. Generate Prisma Client
+npx prisma generate
+
+# 6. (Optional) Open Prisma Studio to view/edit database
+# npx prisma studio
+
+# 7. Run the development server
+npm run dev
+
+# The application will be available at http://localhost:3000
+# The SQLite database file will be created at: prisma/dev.db
+
